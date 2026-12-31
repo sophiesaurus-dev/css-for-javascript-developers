@@ -1,5 +1,14 @@
+
+/* Global styles */
+
 * {
   box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
 }
 
 body {
@@ -7,6 +16,8 @@ body {
   font-size: 1.25rem;
   line-height: 1.5;
 }
+
+/* Typography */
 
 h1 {
   font-size: 2rem;
@@ -24,15 +35,26 @@ strong {
   font-weight: 900;
 }
 
-html,
-body {
-  margin: 0;
-  padding: 0;
+p {
+  margin: 16px 0;
 }
 
+strong {
+  color: #009966;
+}
+
+/* Layout */
+
+.max-width-wrapper {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Header */
+
 header {
-  padding-top: 96px;
-  padding-bottom: 64px;
+  padding: 96px 0 64px;
   border-bottom: 8px solid #999999;
 }
 
@@ -41,32 +63,22 @@ header {
   margin-bottom: 48px;
 }
 
-.max-width-wrapper {
-  max-width: 800px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
 .intro-chunk {
-  max-width: 415px;
-  padding-left: 24px;
-  padding-right: 24px;
+  max-width: 465px;
+  padding: 0 24px;
 }
 
-strong {
-  color: #009966;
+/* Main content */
+
+main {
+  background-color: #666666;
+  padding: 64px 0;
 }
 
 .card {
   background-color: white;
-  padding: 8px 24px 24px 24px;
+  padding: 8px 24px 24px;
   border-bottom: 8px solid #999999;
-}
-
-main {
-  background-color: #666666;
-  padding-top: 72px;
-  padding-bottom: 66px;
 }
 
 .indented-heading {
@@ -75,14 +87,13 @@ main {
   padding: 16px 32px;
   border-bottom: 8px solid #CC9900;
   margin-left: -32px;
-  margin-top: 0px;
+  margin-top: 0;
   margin-bottom: 16px;
 }
 
-.card p:last-child {
-  margin-bottom: 0;
-}
+/* Remove redundant bottom spacing */
 
+.card p:last-child,
 .intro-chunk p:last-child {
   margin-bottom: 0;
 }
